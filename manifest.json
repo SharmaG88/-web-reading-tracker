@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Web Reading Tracker",
+  "version": "1.0.0",
+  "description": "Capture webpage text in one click, then find it again. Saves articles, selections and notes to a searchable local library.",
+
+  "permissions": ["storage", "activeTab", "scripting", "contextMenus", "downloads"],
+
+  "background": { "service_worker": "background.js" },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Web Reading Tracker",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+
+  "commands": {
+    "capture-page": {
+      "suggested_key": { "default": "Ctrl+Shift+S", "mac": "Command+Shift+S" },
+      "description": "Capture the current page"
+    }
+  }
+}

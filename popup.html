@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="dot"></span>
+    <span>Reading Tracker</span>
+  </div>
+  <button id="capture" class="capture">Capture page</button>
+</header>
+
+<div class="stats" id="stats">
+  <div><b id="stat-total">0</b><span>saved</span></div>
+  <div><b id="stat-unread">0</b><span>unread</span></div>
+  <div><b id="stat-words">0</b><span>words</span></div>
+  <div><b id="stat-time">0m</b><span>to read</span></div>
+</div>
+
+<div class="controls">
+  <input id="search" type="search" placeholder="Search titles, sites, text…" autocomplete="off">
+  <div class="chips" id="chips">
+    <button class="chip" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip" data-filter="unread" aria-pressed="false">Unread</button>
+    <button class="chip" data-filter="read" aria-pressed="false">Read</button>
+    <button class="chip" data-filter="selection" aria-pressed="false">Clips</button>
+  </div>
+</div>
+
+<main id="list" class="list"></main>
+
+<div id="empty" class="empty" hidden>
+  <p class="empty-title">Nothing saved yet</p>
+  <p>Hit <b>Capture page</b> above, press <b>Ctrl+Shift+S</b> on any article, or select text and right-click to save just that passage.</p>
+</div>
+
+<footer class="bottom">
+  <button id="export-md" class="ghost">Export Markdown</button>
+  <button id="export-json" class="ghost">Export JSON</button>
+  <button id="clear" class="ghost danger">Clear all</button>
+</footer>
+
+<div id="status" class="status" hidden></div>
+
+<script src="popup.js"></script>
+</body>
+</html>
